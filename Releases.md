@@ -1,0 +1,1 @@
+You can download all the release with [this link](https://github.com/Ajustor/sendingUnicorns/releases), an auto update system is also present in the app and can be triggered in options
